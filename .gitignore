@@ -1,3 +1,17 @@
+# Ignore images and plots
+*.png
 *.jpg
+*.jpeg
+*.pdf
+
+# Python cache
 __pycache__/
 *.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
